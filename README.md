@@ -1,25 +1,18 @@
-# Planning and tracking your work with GitHub Projects and Issues
+# KM Builders Ledger
 
-## Abstractttt
+A responsive, multi-site construction expense and cash-flow tracker.
 
-Learn how GitHub Issues and project planning capabilities balance structure and flexibility for complex software development. Get hands-on with the redesigned GitHub Issues experience and other enhancements and discover practical techniques for leveraging markdown-based issue templates and custom sections that adapt to your team's unique workflows. Perfect for developers and DevOps practitioners seeking to streamline collaboration without sacrificing visibility or accountability.
+## Run locally
 
-## Background 
+Open `index.html` in a modern browser. The dashboard uses Tailwind CSS from its CDN, so an internet connection is needed to load its styling.
 
-This lab was created to support Microsoft Build 2025. A version for general public use will be published in a future release.
+## Features
 
-## Requirements
+- Switch between all sites or an individual project and review budgets, spending, unpaid bills, and client receipts.
+- Create, edit, and delete construction sites, expenses, and client stage receipts.
+- Filter expenses by category, payment mode, status, and search text; toggle bills between paid and pending.
+- Review category spending and site-by-site budget comparisons.
+- Export the selected ledger to CSV and restore the sample data when needed.
+- Automatically save changes in the current browser's `localStorage`.
 
-Currently, this lab requires the environment provided at Microsoft Build 2025.  In the future is should be available for use any GitHub organization.
-
-## License 
-
-This project is licensed under the terms of the MIT open source license. Please refer to the [LICENSE](./LICENSE) for the full terms.
-
-## Maintainers 
-
-@chrisreddington @dmckinstry
-
-## Support
-
-Please refer to the SUPPORT.md file for details.
+Data is stored only in the browser on this device; it is not synchronized or backed up. Export CSV files regularly to keep an external copy.
